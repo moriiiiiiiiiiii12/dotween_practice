@@ -2,7 +2,7 @@ using UnityEngine;
 using DG.Tweening;
 
 
-class Movement : MonoBehaviour
+class Mover : MonoBehaviour
 {
     [SerializeField] private Vector3 _targetPoint;
     [SerializeField] private float _duration;
@@ -13,4 +13,4 @@ class Movement : MonoBehaviour
     {
         transform.DOMove(_targetPoint, _duration).SetLoops(-1, LoopType.Yoyo);
     }
-}
+} 
